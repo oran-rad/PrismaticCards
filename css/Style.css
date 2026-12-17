@@ -1,0 +1,110 @@
+
+
+/* Custom Nav Bar */
+.navbar-custom {
+background-color: #CC95FF;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Makes the page layout go from top to bottom */
+body {
+display: flex; /* Uses Flexbox */
+background-color: #B8A8FF;
+flex-direction: column; /* Stacks items vertically */
+min-height: 100vh; /* Makes page fill the screen */
+}
+
+/* Styles the footer */
+footer {
+margin-top: auto; /* Pushes footer to bottom */
+background-color: #FADCFF; /* Bright pink background */
+color: #f5f5f5; /* White text */
+font-family: 'Comic Sans MS'; /* Fun font style */
+text-align: center; /* Centres text */
+padding: 1.5rem 1rem; /* Adds space inside footer */
+color: #000000;
+}
+
+/* Styles the main footer text */
+footer p {
+margin: 0; /* Removes extra spacing */
+font-size: 1rem; /* Normal text size */
+font-weight: bold; /* Makes text bold */
+color: #000000;
+}
+
+/* Styles the smaller footer text */
+footer small {
+display: block; /* Places text on a new line */
+margin-top: 0.5rem; /* Space above text */
+font-size: 0.9rem; /* Slightly smaller text */
+color: #000000;
+}
+
+/* Adds space between social media icons */
+.site-footer .social-links i {
+margin-left: 5px; /* Small gap between icons */
+}
+
+
+#testimonials {
+padding: 60px 0; /* Adds space above and below the section */
+background-color: #f8f9fa; /* Light grey background */
+}
+.card {
+border: none; /* removes the default Bootstrap border */
+border-radius: 10px; /* adds rounded corners for a softer look */
+box-shadow: 0 6px 12px rgba(0,0,0,0.15); /* adds a subtle shadow for depth */
+}
+/* Style for the card body */
+.card-body {
+text-align: center; /* centers text inside the card */
+background: #747575; /* sets a grey background */
+color: white; /* makes text white for contrast */
+}
+/* Style for the card image */
+.card-img-loc {
+height: 250px; /* fixes image height for consistency */
+object-fit: cover; /* crops image to fit nicely without distortion */
+}
+
+/* Styles the Services section */
+#services {
+padding: 60px 0; /* Adds 60px space above and below the section
+*/
+background-color: #f8f9fa; /* Gives the section a light grey background */
+}
+/* Styles all cards inside the accordion */
+.accordion .card {
+border: none; /* Removes the default Bootstrap card border */
+margin-bottom: 10px; /* Adds 10px of space between each accordion
+card */
+}
+
+/* Styles the information section */
+#information {
+padding: 60px 0; /* Adds space above and below the section */
+background-color: #f8f9fa; /* Sets a light grey background */
+}
+/* Styles all tab buttons */
+.nav-tabs .nav-link {
+color: deepskyblue; /* Changes tab text colour to blue */
+font-weight: bold; /* Makes tab text bold */
+}
+/* Styles the selected tab */
+.nav-tabs .nav-link.active {
+background-color: deepskyblue; /* Blue background for active tab */
+color: white; /* White text on active tab */
+}
+/* Styles the content shown when a tab is clicked */
+.tab-content {
+padding: 20px; /* Adds space inside the content box */
+border: 1px solid #ddd; /* Adds a light grey border */
+background-color: white; /* Sets a white background */
+}
+
+/* Product Style */
+
+
+
+/* Products */
